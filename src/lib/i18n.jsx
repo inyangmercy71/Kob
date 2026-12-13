@@ -90,10 +90,40 @@ const D = {
   "custom": "Zaɓi kwanan wata",
   "from": "Daga",
   "to": "Zuwa"
- }
+ },
+ "yo": {
+ "create": "Ṣẹ̀dá àkáǹtì ìṣòwò rẹ",
+ "welcome": "Káàbọ̀ padà",
+ "signup": "Ṣẹ̀dá àkáǹtì",
+ "login": "Wọlé",
+ "bizName": "Orúkọ ìṣòwò",
+ "phone": "Nọ́mbà WhatsApp",
+ "password": "Ọ̀rọ̀ aṣínà",
+ "confirm": "Tún ọ̀rọ̀ aṣínà tẹ̀",
+ "hint": "Ó kéré tán àmì 8, pẹ̀lú lẹ́tà, nọ́mbà àti àmì pàtàkì",
+ "via": "Fi kóòdù ránṣẹ́ nípasẹ̀",
+ "code": "Kóòdù oní-nọ́mbà 6",
+ "resend": "Fi kóòdù tuntun ránṣẹ́",
+ "send": "Fi kóòdù ìjẹ́rìísí ránṣẹ́",
+ "sent": "A ti fi kóòdù ránṣẹ́",
+ "start": "Jẹ́rìísí kí o bẹ̀rẹ̀ ìdánwò ọ̀fẹ́",
+ "forgot": "Ṣé o gbàgbé ọ̀rọ̀ aṣínà?",
+ "insights": "Òye ìṣòwò",
+ "reports": "Àwọn ìròyìn",
+ "stock": "Ọjà",
+ "account": "Àkáǹtì",
+ "period": "Àkókò",
+ "d1": "Òní",
+ "d3": "Ọjọ́ 3 sẹ́yìn",
+ "d7": "Ọjọ́ 7 sẹ́yìn",
+ "d30": "Oṣù 1 sẹ́yìn",
+ "custom": "Yan ọjọ́ fúnra rẹ",
+ "from": "Láti",
+ "to": "Títí di"
+}
 };
 export const useT = () => { const { S } = useApp(); return (k) => (D[S.lang] || D.en)[k] || D.en[k]; };
 export function LangSelect() {
   const { S, A } = useApp();
-  return <select aria-label="Language" value={S.lang} onChange={(e) => { localStorage.setItem("kd_lang", e.target.value); A.set({ lang: e.target.value }); }}><option value="en">English</option><option value="ig">Igbo</option><option value="ha">Hausa</option></select>;
+  return <select aria-label="Language" value={S.lang} onChange={(e) => { localStorage.setItem("kd_lang", e.target.value); A.set({ lang: e.target.value }); }}><option value="en">English</option><option value="ig">Igbo</option><option value="ha">Hausa</option><option value="yo">Yorùbá</option></select>;
 }
